@@ -2,6 +2,10 @@ a {
     text-decoration: underline;
 }
 
+#channelname {
+    font-style: italic;
+}
+
 @media screen and (max-width: 720px) {
     figure {
         display: inline-block;
