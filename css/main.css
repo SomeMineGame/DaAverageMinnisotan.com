@@ -370,6 +370,16 @@ a {
         grid-area: 1/2/1/3;
         width: 18vw;
         display: flex;
+        position: relative;
+    }
+
+    .image::after {
+        content: "";
+        backdrop-filter: blur(1vw);
+        inset: 0;
+        position: absolute;
+        mask-image: radial-gradient(circle, transparent 50%, red 100%);
+        background-color: black;
     }
 
     .image img {
