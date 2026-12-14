@@ -52,4 +52,8 @@ a {
         color: aliceblue;
         text-align: center;
     }
+
+    #separator {
+        margin: 2.5vw 0 1.5vw 0;
+    }
 }

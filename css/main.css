@@ -13,6 +13,7 @@ body ul {
     position: sticky;
     top: 0;
     text-align: center;
+    z-index: 1000;
 }
 
 li {
@@ -59,6 +60,7 @@ footer {
     text-align: center;
     position:fixed;
     bottom: 0;
+    z-index: 1000;
 }
 
 footer ul li a{
@@ -76,6 +78,10 @@ footer ul li a{
 hr {
     background-color: #4484af;
     border: none;
+}
+
+#separator {
+    background-color: #7d7;
 }
 
 /* Left And Right Floated Elements*/
@@ -204,6 +210,10 @@ a {
 
     .desktop {
         display: none;
+    }
+
+    #separator {
+        margin: 8vw 0 2vw 0;
     }
 }
 
@@ -380,6 +390,8 @@ a {
         position: absolute;
         mask-image: radial-gradient(circle, transparent 50%, red 100%);
         background-color: black;
+        cursor: pointer;
+        z-index: 1;
     }
 
     .image img {

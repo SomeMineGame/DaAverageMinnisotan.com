@@ -1,5 +1,5 @@
 function loadChannelData(name) {
-    fetch('https://development.' + document.location.hostname + '/' + name + '.json', {cache: "no-cache"})
+    fetch('https://development.' + document.location.hostname.replace('development.', '') + '/' + name + '.json', {cache: "no-cache"})
         .then(response => {
             if (!response.ok) {
                 throw new Error("Network response was not ok.");
